@@ -1,5 +1,6 @@
 import { Snowfall } from './components/Snowfall'
 import { HollyCorners } from './components/HollyCorners'
+import { SoundReveal } from './components/SoundReveal'
 import './App.css'
 
 const flyingMom = 'https://mtubxtuvfxoiey2l.public.blob.vercel-storage.com/Gemini_Generated_Image%20%281%29.jpeg';
@@ -37,7 +38,7 @@ export default function App() {
         <p className="hero__subtitle">
           Mom always have something to drink
           <br />
-          That's because she is a super mom
+          <SoundReveal>That's because she is a super mom</SoundReveal>
         </p>
 
         <div className="cards" aria-hidden="true">
@@ -48,7 +49,7 @@ export default function App() {
         <p className="hero__subtitle">
           Mom always have something to eat
           <br />
-          That's because she is a super mom
+          <SoundReveal>That's because she is a super mom</SoundReveal>
         </p>
 
       </main>
