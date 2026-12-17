@@ -1,0 +1,57 @@
+import { Snowfall } from './components/Snowfall'
+import { HollyCorners } from './components/HollyCorners'
+import './App.css'
+
+const flyingMom = 'https://mtubxtuvfxoiey2l.public.blob.vercel-storage.com/Gemini_Generated_Image%20%281%29.jpeg';
+const familyPic = 'https://mtubxtuvfxoiey2l.public.blob.vercel-storage.com/family.png'
+const foodPic = 'https://mtubxtuvfxoiey2l.public.blob.vercel-storage.com/food.png'
+
+export default function App() {
+  return (
+    <div className="app">
+      <Snowfall />
+      <HollyCorners />
+
+      <main className="content">
+        <div className="oval-frame">
+          <img src={flyingMom} alt="Description" />
+        </div>
+        <header className="hero">
+          <h1 className="hero__title">
+            Merry Christmas
+            <br />
+            Super mom
+          </h1>
+          <p className="hero__subtitle">
+            Why my mom is the best
+            <br />
+            A Christmas tribute
+          </p>
+        </header>
+
+        <div className="cards" aria-hidden="true">
+          <div className="cards__picture">
+            <img src={familyPic} alt="Description" />
+          </div>
+        </div>
+        <p className="hero__subtitle">
+          Mom always have something to drink
+          <br />
+          That's because she is a super mom
+        </p>
+
+        <div className="cards" aria-hidden="true">
+          <div className="cards__picture">
+            <img src={foodPic} alt="Description" />
+          </div>
+        </div>
+        <p className="hero__subtitle">
+          Mom always have something to eat
+          <br />
+          That's because she is a super mom
+        </p>
+
+      </main>
+    </div>
+  )
+}

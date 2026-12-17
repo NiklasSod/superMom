@@ -1,0 +1,36 @@
+.corners {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.corners__item {
+  position: absolute;
+  width: clamp(110px, 18vw, 180px);
+  height: clamp(110px, 18vw, 180px);
+  overflow: visible;
+}
+
+.corners__item--tl {
+  top: 0;
+  left: 0;
+}
+
+.corners__item--tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.corners__item--bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.corners__item--br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1, -1);
+}

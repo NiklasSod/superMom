@@ -1,0 +1,65 @@
+.app {
+  position: relative;
+  min-height: 100dvh;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: calc(env(safe-area-inset-top, 0px) + 48px) 24px 72px;
+  text-align: center;
+}
+
+.hero__title {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 8vw, 3.25rem);
+  letter-spacing: 0.01em;
+  color: var(--gold-deep);
+}
+
+.hero__subtitle {
+  margin: 12px auto 0;
+  max-width: 30ch;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+.oval-frame {
+  width: 320px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  margin-bottom: 1rem;
+}
+
+.oval-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  margin: 24px auto 0;
+  max-width: 320px;
+  border-radius: 20%;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+.cards__picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
